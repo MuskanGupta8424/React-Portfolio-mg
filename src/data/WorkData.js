@@ -1,17 +1,16 @@
 // work data
 
 export const Work = [
-    {
+     {
         id: 1,
         name: "PromptRoute – AI Chat Platform",
-        description: "An AI-powered chat platform built with Next.js and Gen AI. Features include real-time AI streaming responses, secure user authentication, chat history management, prompt caching, and RAG for context-aware responses.",
+        description: "An AI-powered chat platform built with Next.js and Generative AI, featuring streaming responses, secure authentication, chat history, prompt caching, and RAG for context-aware conversations.",
         tags: [
             "Next.js",
             "TypeScript",
-            "Gen AI",
+            "Generative AI",
             "Neon PostgreSQL",
-            "Postgresql",
-            "REDIS",
+            "Redis",
             "Tailwind CSS"
         ],
         demo: "https://promptroute-indol.vercel.app/login",
